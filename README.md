@@ -1,5 +1,7 @@
 # DataAnalyzer
 
+[![DataAnalyzer CI](https://github.com/nikitasuworov11111/DataAnalyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/nikitasuworov11111/DataAnalyzer/actions/workflows/ci.yml)
+
 Учебный проект: генерация случайных данных, вычисление статистики,
 поиск корреляций и сохранение результатов в JSON.
 
